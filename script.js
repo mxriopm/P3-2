@@ -1,3 +1,12 @@
+
+var colores = ["#ffdac3","#ffc3d6","#fffdc3","#c3ffc5","#d5c3ff"]
+var contador = 0
+var fondo = document.querySelector("body")
+function cambiar(){
+    fondo.style.backgroundColor = colores[contador]
+    contador++
+    if (contador == 5) {
+        contador = 0
 function login() {
     let usuario = document.getElementById("usuario").value;
     let password = document.getElementById("password").value;
@@ -7,6 +16,7 @@ function login() {
     } else {
         alert("Usuario o contraseña incorrectos");
     }
+<<<<<<< HEAD
 }
 const fuentes = [
     "Arial",
@@ -29,3 +39,6 @@ function regresarInicio() {
     alert("Regresando al inicio...");
     window.location.href = "index.html";
 }
+=======
+}
+>>>>>>> Edwin
