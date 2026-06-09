@@ -25,3 +25,7 @@ boton.addEventListener("click", () => {
     indice = (indice + 1) % fuentes.length;
     document.body.style.fontFamily = fuentes[indice];
 });
+function regresarInicio() {
+    alert("Regresando al inicio...");
+    window.location.href = "index.html";
+}
